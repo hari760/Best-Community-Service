@@ -34,6 +34,18 @@
   opacity: 0.8;
 }
 
+.reset {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-link);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 .column {
   display: flex;
   flex-direction: column;

@@ -1,5 +1,6 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { SERVICE_LINKS } from '../../data/navigation.js'
+import { resetDemo } from '../../services/db.js'
 import styles from './Footer.module.css'
 
 // Organization / Support / Follow Us pages have no Figma frames and are out of scope,
@@ -11,6 +12,15 @@ const STATIC_COLUMNS = [
 ]
 
 export default function Footer() {
+  const navigate = useNavigate()
+
+  const handleReset = () => {
+    if (window.confirm('Reset the demo? This signs you out and clears all bookings made in this browser.')) {
+      resetDemo()
+      navigate('/')
+    }
+  }
+
   return (
     <footer className={styles.footer}>
       <div className={styles.brand}>
@@ -21,8 +31,12 @@ export default function Footer() {
           A local non-profit organization.
         </p>
         <p className={styles.demoNote}>
-          Demo app: payments, emails and volunteer checks are simulated. All data is fictional.
+          Demo app: payments, emails and volunteer checks are simulated. All data is fictional and
+          saved only in this browser.
         </p>
+        <button type="button" className={styles.reset} onClick={handleReset}>
+          Reset demo data
+        </button>
       </div>
 
       <div className={styles.column}>
