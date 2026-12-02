@@ -58,6 +58,13 @@ export function formatHour(h) {
   return mins ? `${h12}:${String(mins).padStart(2, '0')} ${suffix}` : `${h12} ${suffix}`
 }
 
+/** Compact Figma style: "9 AM–12 PM", "1–4 PM", "6–7:30 PM". */
+export function compactRange(start, end) {
+  const s = formatHour(start)
+  const e = formatHour(end)
+  return start < 12 === end < 12 ? `${s.replace(/ (AM|PM)$/, '')}–${e}` : `${s}–${e}`
+}
+
 /** "6 PM – 8 PM" */
 export function formatRange(start, end) {
   return `${formatHour(start)} – ${formatHour(end)}`

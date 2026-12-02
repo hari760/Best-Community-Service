@@ -17,12 +17,12 @@
   font-size: 14px;
 }
 
-/* Figma "Continue" on calendar pages: 160 x 52 */
+/* Figma "Button/Secondary/Big" (Continue on calendar pages): 165 x 64 */
 .lg {
-  min-width: 160px;
-  padding: 16px 32px;
-  border-radius: 26px;
-  font-size: 15px;
+  min-width: 165px;
+  padding: 21px 40px;
+  border-radius: 33px;
+  font-size: 16px;
 }
 
 .primary {
