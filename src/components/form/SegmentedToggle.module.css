@@ -1,0 +1,27 @@
+/* Figma Toggle/Care-Type (2050:135) */
+.toggle {
+  display: inline-flex;
+  align-self: flex-start;
+  gap: 4px;
+  padding: 4px;
+  background: #f0f2f6;
+  border-radius: 22px;
+}
+
+.option,
+.selected {
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 18px;
+  background: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-body);
+  cursor: pointer;
+}
+
+.selected {
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  color: var(--color-link);
+}

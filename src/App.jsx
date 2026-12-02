@@ -14,11 +14,16 @@ import ClassDetails from './pages/classes/ClassDetails.jsx'
 import ClassCheckout from './pages/classes/ClassCheckout.jsx'
 import TeachForm from './pages/classes/TeachForm.jsx'
 import TeachAvailability from './pages/classes/TeachAvailability.jsx'
+import { TransportHome, TransportServices } from './pages/transport/TransportHome.jsx'
+import ShuttleSchedule from './pages/transport/ShuttleSchedule.jsx'
+import RideDetails from './pages/transport/RideDetails.jsx'
+import RideCheckout from './pages/transport/RideCheckout.jsx'
+import DriveAvailability from './pages/transport/DriveAvailability.jsx'
+import DriveCredentials from './pages/transport/DriveCredentials.jsx'
 import { ComingSoon, NotFound } from './pages/StatusPage.jsx'
 
 // Routes not built yet render a labelled placeholder; each one is replaced by its work package.
 const PLANNED = [
-  { path: '/transport', name: 'Transportation', wp: 'WP11' },
   { path: '/home-care', name: 'Home Care', wp: 'WP13' },
   { path: '/donate', name: 'Donations', wp: 'WP15' },
   { path: '/profile', name: 'Profile', wp: 'WP16' },
@@ -45,6 +50,14 @@ export default function App() {
         <Route path="classes/session/:sessionId/checkout" element={authed(<ClassCheckout />)} />
         <Route path="classes/teach" element={authed(<TeachForm />)} />
         <Route path="classes/teach/availability" element={authed(<TeachAvailability />)} />
+
+        <Route path="transport" element={<TransportHome />} />
+        <Route path="transport/services" element={<TransportServices />} />
+        <Route path="transport/shuttle" element={<ShuttleSchedule />} />
+        <Route path="transport/ride" element={<RideDetails />} />
+        <Route path="transport/ride/checkout" element={authed(<RideCheckout />)} />
+        <Route path="transport/drive" element={authed(<DriveAvailability />)} />
+        <Route path="transport/drive/credentials" element={authed(<DriveCredentials />)} />
 
         <Route path="my-bookings" element={authed(<ComingSoon name="My Bookings" wp="WP16" />)} />
         {PLANNED.map((r) => (

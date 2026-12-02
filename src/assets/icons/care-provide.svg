@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Provide" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M56 28C56 12.536 43.464 0 28 0C12.536 0 0 12.536 0 28C0 43.464 12.536 56 28 56C43.464 56 56 43.464 56 28Z" fill="#E9F6EE"/>
+<path id="Vector_2" d="M15 31H21L27 35H34C34.5304 35 35.0391 34.7893 35.4142 34.4142C35.7893 34.0391 36 33.5304 36 33C36 32.4696 35.7893 31.9609 35.4142 31.5858C35.0391 31.2107 34.5304 31 34 31H29" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="#228B54"/>
+<path id="Vector_3" d="M21 31L25 28H31" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke="#228B54"/>
+<path id="Vector_4" d="M33 24C33 24 29 21.6 29 19C28.8939 18.4696 29.0029 17.9187 29.3029 17.4686C29.603 17.0185 30.0696 16.7061 30.6 16.6C31.1304 16.4939 31.6813 16.6029 32.1314 16.9029C32.5815 17.203 32.8939 17.6696 33 18.2C33.1061 17.6696 33.4185 17.203 33.8686 16.9029C34.3187 16.6029 34.8696 16.4939 35.4 16.6C35.9304 16.7061 36.397 17.0185 36.6971 17.4686C36.9971 17.9187 37.1061 18.4696 37 19C37 21.6 33 24 33 24Z" fill="#228B54"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

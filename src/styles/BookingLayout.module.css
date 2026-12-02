@@ -1,0 +1,126 @@
+/* Shared layout for booking pages with a summary sidebar (Figma Ride-Details, Care-Details):
+   863px main column + 20px gap + 289px sidebar, using the narrower page gutter. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  margin: 0 -47px;
+}
+
+.columns {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 863px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 32px 40px 36px;
+  background: #fff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.cardSubtitle {
+  margin-top: -14px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row > * {
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.continueRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: -309px;
+}
+
+.sidebar {
+  position: sticky;
+  top: 16px;
+  width: 289px;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(13, 26, 64, 0.06);
+}
+
+.sideTitle {
+  padding: 16px 20px;
+  background: #f9fafc;
+  border-bottom: 1px solid #eef0f3;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.summaryList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 18px 20px 6px;
+  font-size: 12px;
+}
+
+.summaryList div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.summaryList dt {
+  color: var(--color-body);
+}
+
+.summaryList dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+  color: var(--color-navy);
+}
+
+.divider {
+  margin: 4px 0;
+  border-top: 1px solid #eef0f3;
+}
+
+.total {
+  padding: 8px 20px 20px;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: right;
+  color: #191d23;
+}
+
+.total span {
+  margin-left: 4px;
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--color-placeholder);
+}

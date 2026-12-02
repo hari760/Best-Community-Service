@@ -1,0 +1,120 @@
+/* Figma Shuttle-Schedule (37:3749): Card/Shuttle-Map 1000px, map image 920px */
+.shuttleCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 1000px;
+  margin: 16px auto 0;
+  padding: 36px 40px 40px;
+  background: #fff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.note {
+  padding: 10px 14px;
+  background: #f3edfb;
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--color-navy);
+}
+
+.mapFrame {
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.map {
+  width: 100%;
+  height: auto;
+}
+
+.subTitle {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.sample {
+  margin-top: -12px;
+  font-size: 12px;
+}
+
+.tables {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th,
+.table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.table thead th {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-body);
+}
+
+.table tbody th {
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.table td {
+  color: #d9691a;
+  font-weight: 700;
+}
+
+.departTitle {
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.departures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.departures li {
+  min-width: 72px;
+  padding: 6px 10px;
+  border: 1px solid rgba(230, 126, 34, 0.5);
+  border-radius: 6px;
+  background: #fff1e2;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  color: #b0580a;
+}
+
+.homeRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}

@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Registered" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M56 28C56 12.536 43.464 0 28 0C12.536 0 0 12.536 0 28C0 43.464 12.536 56 28 56C43.464 56 56 43.464 56 28Z" fill="#E9F6EE"/>
+<path id="Vector_2" d="M30 23C30 25.7614 27.7614 28 25 28C22.2386 28 20 25.7614 20 23C20 20.2386 22.2386 18 25 18C27.7614 18 30 20.2386 30 23Z" stroke-width="2.2" stroke="#228B54"/>
+<path id="Vector_3" d="M16 38C16 33 20 30 25 30C30 30 34 33 34 38" stroke-width="2.2" stroke-linecap="round" stroke="#228B54"/>
+<path id="Vector_4" d="M37 30C37 30 33 27.6 33 25C32.8939 24.4696 33.0029 23.9187 33.3029 23.4686C33.603 23.0185 34.0696 22.7061 34.6 22.6C35.1304 22.4939 35.6813 22.6029 36.1314 22.9029C36.5815 23.203 36.8939 23.6696 37 24.2C37.1061 23.6696 37.4185 23.203 37.8686 22.9029C38.3187 22.6029 38.8696 22.4939 39.4 22.6C39.9304 22.7061 40.397 23.0185 40.6971 23.4686C40.9971 23.9187 41.1061 24.4696 41 25C41 27.6 37 30 37 30Z" fill="#228B54"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

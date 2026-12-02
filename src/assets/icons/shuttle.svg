@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Shuttle" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M56 28C56 12.536 43.464 0 28 0C12.536 0 0 12.536 0 28C0 43.464 12.536 56 28 56C43.464 56 56 43.464 56 28Z" fill="#F3ECFC"/>
+<path id="Vector_2" d="M21 15H35C37.2091 15 39 16.7909 39 19V33C39 35.2091 37.2091 37 35 37H21C18.7909 37 17 35.2091 17 33V19C17 16.7909 18.7909 15 21 15Z" stroke-width="2.2" stroke="#8250C8"/>
+<path id="Vector_3" d="M17 27H39M22 20H34" stroke-width="2.2" stroke-linecap="round" stroke="#8250C8"/>
+<path id="Vector_4" d="M22.5 33.6C23.3837 33.6 24.1 32.8837 24.1 32C24.1 31.1163 23.3837 30.4 22.5 30.4C21.6163 30.4 20.9 31.1163 20.9 32C20.9 32.8837 21.6163 33.6 22.5 33.6Z" fill="#8250C8"/>
+<path id="Vector_5" d="M33.5 33.6C34.3837 33.6 35.1 32.8837 35.1 32C35.1 31.1163 34.3837 30.4 33.5 30.4C32.6163 30.4 31.9 31.1163 31.9 32C31.9 32.8837 32.6163 33.6 33.5 33.6Z" fill="#8250C8"/>
+<path id="Vector_6" d="M21 37V40M35 37V40" stroke-width="2.2" stroke-linecap="round" stroke="#8250C8"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

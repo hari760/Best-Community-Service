@@ -8,5 +8,7 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: './src/test/setup.js',
     globals: true,
+    // Full user-journey tests render many pages in jsdom; give them room when run in parallel.
+    testTimeout: 30000,
   },
 })

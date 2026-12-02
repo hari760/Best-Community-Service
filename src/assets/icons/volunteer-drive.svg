@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Driver" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M56 28C56 12.536 43.464 0 28 0C12.536 0 0 12.536 0 28C0 43.464 12.536 56 28 56C43.464 56 56 43.464 56 28Z" fill="#E9F6EE"/>
+<path id="Vector_2" d="M39 28C39 34.0751 34.0751 39 28 39C21.9249 39 17 34.0751 17 28C17 21.9249 21.9249 17 28 17C34.0751 17 39 21.9249 39 28Z" stroke-width="2.2" stroke="#228B54"/>
+<path id="Vector_3" d="M31 28C31 29.6569 29.6569 31 28 31C26.3431 31 25 29.6569 25 28C25 26.3431 26.3431 25 28 25C29.6569 25 31 26.3431 31 28Z" stroke-width="2.2" stroke="#228B54"/>
+<path id="Vector_4" d="M17.5 26H25M31 26H38.5M28 31V39" stroke-width="2.2" stroke-linecap="round" stroke="#228B54"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>
