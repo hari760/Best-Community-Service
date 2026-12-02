@@ -59,6 +59,13 @@
   cursor: pointer;
 }
 
+.userName {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-navy);
+  white-space: nowrap;
+}
+
 .iconButton {
   display: inline-flex;
   padding: 0;
