@@ -155,17 +155,18 @@ textarea.control {
 }
 
 /* Stepper (catering guests) */
+/* Figma Add-ons "Guests" row (2017:204) */
 .stepper {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 14px;
-  background: #eef1f5;
+  padding: 12px 16px;
+  background: #f0f2f6;
   border-radius: 8px;
 }
 
 .stepperLabel {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--color-navy);
 }
@@ -173,22 +174,24 @@ textarea.control {
 .stepperControls {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .stepperMinus,
 .stepperPlus {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  border: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 14px;
+  border: 1px solid transparent;
   font-size: 16px;
+  font-weight: 700;
   line-height: 1;
   cursor: pointer;
 }
 
 .stepperMinus {
   background: #fff;
+  border-color: var(--color-border);
   color: var(--color-navy);
 }
 
@@ -206,7 +209,7 @@ textarea.control {
 .stepperValue {
   min-width: 28px;
   text-align: center;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--color-link);
 }

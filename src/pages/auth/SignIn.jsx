@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { Link, Navigate, useLocation } from 'react-router-dom'
 import BackButton from '../../components/BackButton.jsx'
 import Button from '../../components/form/Button.jsx'
 import Field from '../../components/form/Field.jsx'
@@ -7,13 +7,13 @@ import { Alert, FormActions, FormCard } from '../../components/form/FormCard.jsx
 import { rules, useForm } from '../../components/form/useForm.js'
 import { signIn } from '../../services/auth.js'
 import { useAuth } from '../../auth/useAuth.js'
-import { useReturnPath } from '../../auth/useReturnPath.js'
+import { useReturnPath, useReturnToOrigin } from '../../auth/useReturnPath.js'
 import styles from './Auth.module.css'
 
 export default function SignIn() {
-  const navigate = useNavigate()
   const location = useLocation()
   const returnPath = useReturnPath()
+  const returnToOrigin = useReturnToOrigin()
   const user = useAuth()
   const [submitting, setSubmitting] = useState(false)
   const [formError, setFormError] = useState('')
@@ -25,14 +25,14 @@ export default function SignIn() {
     },
   )
 
-  if (user && !submitting) return <Navigate to={returnPath} replace />
+  if (user && !submitting) return <Navigate to={returnPath} replace state={location.state?.from?.state} />
 
   const onSubmit = form.handleSubmit(async (values) => {
     setSubmitting(true)
     setFormError('')
     try {
       await signIn(values)
-      navigate(returnPath, { replace: true })
+      returnToOrigin()
     } catch (err) {
       setFormError(err.message)
       setSubmitting(false)
