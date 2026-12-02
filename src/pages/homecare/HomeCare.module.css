@@ -1,0 +1,122 @@
+/* Figma Card/Care-Slots (2050:131): 1000px card, px40 py36, gap 22 */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 1000px;
+  margin: 16px auto 0;
+  padding: 36px 40px;
+  background: #fff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.subtitle {
+  font-size: 14px;
+}
+
+.continueRow {
+  display: flex;
+  justify-content: flex-end;
+  width: 1000px;
+  margin: 28px auto 0;
+}
+
+/* Care-Details */
+.typeTag {
+  padding: 3px 10px;
+  border-radius: 10px;
+  background: #e8f1fd;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-link);
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 14px 16px;
+  background: #f0f2f6;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+/* Care-Provide-Slots: Figma checkbox cards for the type of care */
+.typePicker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.typeLegend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-body);
+}
+
+.typeOptions {
+  display: flex;
+  gap: 16px;
+}
+
+.typeOption,
+.typeOptionActive {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-navy);
+  cursor: pointer;
+}
+
+.typeOptionActive {
+  background: #e8f1fd;
+  border: 1.5px solid var(--color-link);
+}
+
+.typeOption input,
+.typeOptionActive input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-link);
+}
+
+.typeHint {
+  font-size: 12px;
+}
