@@ -1,0 +1,193 @@
+/* Figma: BCS-Home (21:241). Sections are 1000px wide, left-aligned at the page gutter. */
+.home {
+  display: flex;
+  flex-direction: column;
+  width: 1000px;
+  padding-top: 71px;
+}
+
+/* Section/Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 56px;
+  border-radius: var(--radius-card);
+  background: linear-gradient(90deg, var(--hero-from), var(--hero-to));
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 500px;
+}
+
+.heroTitle {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.heroText {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.donate {
+  padding: 14px 28px;
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.donate:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.heroImg {
+  width: 344px;
+  height: 280px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Section/About-Us */
+.about {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 189px;
+  padding: 40px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-panel);
+}
+
+.aboutImgWrap {
+  flex-shrink: 0;
+  width: 300px;
+  height: 220px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.aboutImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.aboutCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aboutTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.aboutText {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* Section/Our-Services */
+.services {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 180px;
+}
+
+.servicesTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards > li {
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 315px;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.card:hover {
+  border-color: var(--color-link);
+}
+
+.cardImgWrap {
+  flex-shrink: 0;
+  height: 120px;
+  background: #fff;
+}
+
+.cardImgCover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardImgContain {
+  width: 100%;
+  height: 100%;
+  padding: 8px 0;
+  object-fit: contain;
+}
+
+.cardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px 16px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.cardText {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.explore {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-link);
+}

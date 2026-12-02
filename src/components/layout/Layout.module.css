@@ -1,0 +1,31 @@
+/* Figma "BG": vertical gradient #EBF0F3 → white behind every page. */
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--color-bg-top) 24%, #ffffff 100%);
+}
+
+.main {
+  flex: 1;
+  padding: 24px var(--page-gutter) 120px;
+}
+
+.main:focus {
+  outline: none;
+}
+
+.skipLink {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  padding: 8px 16px;
+  background: var(--color-navy);
+  color: #fff;
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.skipLink:focus {
+  top: 12px;
+}

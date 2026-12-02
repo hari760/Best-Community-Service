@@ -1,0 +1,72 @@
+/* Figma: NavBar (72px tall, 1px #565656 bottom rule, transparent over the page gradient). */
+.bar {
+  display: flex;
+  align-items: center;
+  height: 72px;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--color-nav-border);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-navy);
+  white-space: nowrap;
+}
+
+.services {
+  display: flex;
+  gap: 28px;
+  margin-left: 59px;
+}
+
+.link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-navy);
+  white-space: nowrap;
+}
+
+.link:hover {
+  color: var(--color-link);
+}
+
+.active {
+  font-weight: 700;
+  color: var(--color-link);
+}
+
+.utility {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  margin-left: auto;
+}
+
+.utilityItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.36px;
+  color: #000;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.iconButton {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+[aria-disabled='true'] {
+  cursor: default;
+}

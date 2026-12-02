@@ -1,0 +1,57 @@
+/* Figma: Footer */
+.footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+  padding: 56px var(--page-gutter);
+  background: var(--color-footer);
+  border-top: 1px solid var(--color-border);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 220px;
+}
+
+.brandName {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.legal {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--color-body);
+}
+
+.demoNote {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--color-body);
+  opacity: 0.8;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.columnTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.item {
+  font-size: 14px;
+  color: var(--color-body);
+}
+
+a.item:hover {
+  color: var(--color-link);
+}
