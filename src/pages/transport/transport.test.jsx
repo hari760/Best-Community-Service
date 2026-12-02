@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from '@testing-library/react'
+import { fireEvent, screen, within, waitFor } from '@testing-library/react'
 import { beforeEach } from 'vitest'
 import { renderApp } from '../../test/renderApp.jsx'
 import { resetDemo, setClock, setLatency } from '../../services/db.js'
@@ -37,7 +37,7 @@ describe('Transportation (WP11, WP12)', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }))
     expect(screen.getByText('Choose a pickup time on the calendar.')).toBeInTheDocument()
 
-    const slot = await vi.waitFor(() => {
+    const slot = await waitFor(() => {
       const list = openSlots()
       expect(list.length).toBeGreaterThan(0)
       return list[0]
@@ -73,7 +73,7 @@ describe('Transportation (WP11, WP12)', () => {
   it('a volunteer driver covers a window, which then opens for riders (journey 6, REQ-5-5, REQ-5-6)', async () => {
     await signIn({ email: 'demo@bcs.test', password: 'demo1234' })
     renderApp('/transport/drive')
-    const slot = await vi.waitFor(() => {
+    const slot = await waitFor(() => {
       const list = openSlots()
       expect(list.length).toBeGreaterThan(0)
       return list[0]

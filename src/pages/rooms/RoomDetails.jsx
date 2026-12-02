@@ -17,6 +17,7 @@ import { now } from '../../services/db.js'
 import roomIcon from '../../assets/icons/room.svg'
 import { EQUIPMENT, describeAddOns } from './roomText.js'
 import styles from './Rooms.module.css'
+import Loading from '../../components/Loading.jsx'
 
 /** Week offset (0..3) for a "YYYY-MM-DD" search date, so the calendar opens on that week. */
 function offsetFor(date) {
@@ -46,7 +47,7 @@ export default function RoomDetails() {
 
   if (roomQuery.error?.code === 'NOT_FOUND') return <NotFound />
   const room = roomQuery.data
-  if (!room) return <p role="status">Loading room…</p>
+  if (!room) return <Loading label="Loading room…" />
 
   const addOns = addOnsTotal({ equipment, cateringGuests })
   const total = (selectedSlot?.price ?? 0) + addOns
@@ -184,6 +185,8 @@ export default function RoomDetails() {
             <WeekCalendar
               week={weekQuery.data}
               loading={weekQuery.loading}
+              error={weekQuery.error}
+              onRetry={weekQuery.reload}
               selected={selected}
               onSelectionChange={onSelectionChange}
               onWeekChange={(o) => {

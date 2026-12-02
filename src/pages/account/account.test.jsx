@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from '@testing-library/react'
+import { fireEvent, screen, within, waitFor } from '@testing-library/react'
 import { beforeEach } from 'vitest'
 import { renderApp } from '../../test/renderApp.jsx'
 import { resetDemo, setClock, setLatency } from '../../services/db.js'
@@ -34,7 +34,7 @@ describe('My Bookings, Profile and notifications (WP16)', () => {
     await seedActivity()
     renderApp('/my-bookings')
     const list = await screen.findByRole('list')
-    await vi.waitFor(() => expect(within(list).getAllByRole('listitem')).toHaveLength(2))
+    await waitFor(() => expect(within(list).getAllByRole('listitem')).toHaveLength(2))
     expect(within(list).getByText('Watercolor Basics', { selector: 'h2' })).toBeInTheDocument()
     expect(within(list).getByText('Volunteer · Driving')).toBeInTheDocument()
 

@@ -54,6 +54,8 @@ export default function CareSlots() {
         <WeekCalendar
           week={week.data}
           loading={week.loading}
+          error={week.error}
+          onRetry={week.reload}
           selected={selected}
           onSelectionChange={(ids) => {
             setSelected(ids)

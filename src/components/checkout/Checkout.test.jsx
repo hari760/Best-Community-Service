@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { beforeEach } from 'vitest'
 import Checkout from './Checkout.jsx'
@@ -56,7 +56,7 @@ describe('Checkout (WP7)', () => {
 
     fillCard()
     fireEvent.click(payButton)
-    await vi.waitFor(() => expect(onSuccess).toHaveBeenCalled())
+    await waitFor(() => expect(onSuccess).toHaveBeenCalled())
     expect(onSuccess.mock.calls[0][0].ref).toMatch(/^BCS-RM-/)
     expect(JSON.stringify(read())).not.toContain('4242') // REQ-2-6
   })

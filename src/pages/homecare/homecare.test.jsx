@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react'
+import { fireEvent, screen, waitFor } from '@testing-library/react'
 import { beforeEach } from 'vitest'
 import { renderApp } from '../../test/renderApp.jsx'
 import { resetDemo, setClock, setLatency } from '../../services/db.js'
@@ -16,7 +16,7 @@ beforeEach(() => {
 const fill = (label, value) => fireEvent.change(screen.getByLabelText(label), { target: { value } })
 const openSlots = () => screen.getAllByRole('button').filter((b) => /: available/.test(b.getAttribute('aria-label') ?? '') && !b.disabled)
 const waitForOpen = () =>
-  vi.waitFor(() => {
+  waitFor(() => {
     const list = openSlots()
     expect(list.length).toBeGreaterThan(0)
     return list
@@ -36,7 +36,7 @@ describe('Home Care (WP13, WP14)', () => {
 
     const elderly = (await waitForOpen()).map((b) => b.getAttribute('aria-label'))
     fireEvent.click(screen.getByRole('radio', { name: 'Disability support' }))
-    await vi.waitFor(() => expect(openSlots().map((b) => b.getAttribute('aria-label'))).not.toEqual(elderly))
+    await waitFor(() => expect(openSlots().map((b) => b.getAttribute('aria-label'))).not.toEqual(elderly))
     fireEvent.click(screen.getByRole('radio', { name: 'Elderly care' }))
 
     fireEvent.click(screen.getByRole('button', { name: 'Continue' }))

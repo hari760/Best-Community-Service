@@ -8,6 +8,7 @@ import { getClassSession } from '../../services/slots.js'
 import { CLASS_CATEGORIES } from '../../services/seed.js'
 import { formatRange, longDate } from '../../services/dates.js'
 import styles from './Classes.module.css'
+import Loading from '../../components/Loading.jsx'
 
 function durationLabel(start, end) {
   const hrs = end - start
@@ -23,7 +24,7 @@ export default function ClassDetails() {
 
   if (query.error) return <NotFound />
   const s = query.data
-  if (!s) return <p role="status">Loading class…</p>
+  if (!s) return <Loading label="Loading class…" />
 
   const category = CLASS_CATEGORIES.find((c) => c.id === s.category)?.label
   const canRegister = s.status === 'available'

@@ -5,6 +5,7 @@ import { useAuth } from '../auth/useAuth.js'
 import { useAsync } from '../hooks/useAsync.js'
 import { getBooking } from '../services/bookings.js'
 import { longDate, toISODate } from '../services/dates.js'
+import Loading from '../components/Loading.jsx'
 
 const TITLES = {
   room: 'Booking confirmed',
@@ -26,7 +27,7 @@ export default function BookingConfirmation() {
 
   if (query.error) return <NotFound />
   const booking = query.data
-  if (!booking) return <p role="status">Loading…</p>
+  if (!booking) return <Loading />
 
   const isApplication = booking.kind === 'application'
   const isDonation = booking.type === 'donation'

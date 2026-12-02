@@ -62,6 +62,6 @@ describe('Donations (WP15)', () => {
 
     fireEvent.click(screen.getAllByRole('link', { name: 'My Bookings' })[0])
     expect(await screen.findByRole('heading', { name: 'My Bookings', level: 1 })).toBeInTheDocument()
-    expect(screen.getByText('Donation', { selector: 'p' })).toBeInTheDocument()
+    expect(await screen.findByText('Donation', { selector: 'p' })).toBeInTheDocument() // list loads async
   })
 })

@@ -1,4 +1,4 @@
-import { fireEvent, screen } from '@testing-library/react'
+import { fireEvent, screen, waitFor } from '@testing-library/react'
 import { beforeEach } from 'vitest'
 import { renderApp } from '../../test/renderApp.jsx'
 import { resetDemo, setClock, setLatency } from '../../services/db.js'
@@ -23,7 +23,7 @@ describe('Classes (WP9, WP10)', () => {
   it('registers for Watercolor Basics and pays $10 (journey 2, REQ-4-1, REQ-4-2)', async () => {
     await signIn({ email: 'demo@bcs.test', password: 'demo1234' })
     renderApp('/classes/calendar')
-    const watercolor = await vi.waitFor(() => {
+    const watercolor = await waitFor(() => {
       const b = slotButton(/Watercolor Basics: open/)
       expect(b).toBeDefined()
       return b
@@ -68,7 +68,7 @@ describe('Classes (WP9, WP10)', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Submit' }))
     expect(screen.getByText('Pick at least one time you can cover.')).toBeInTheDocument()
 
-    const open = await vi.waitFor(() => {
+    const open = await waitFor(() => {
       const list = screen.getAllByRole('button').filter((b) => /: open$/.test(b.getAttribute('aria-label') ?? ''))
       expect(list.length).toBeGreaterThan(1)
       return list
@@ -84,6 +84,6 @@ describe('Classes (WP9, WP10)', () => {
     unmount()
 
     renderApp('/classes/calendar')
-    await vi.waitFor(() => expect(screen.getAllByText('Intro to Sketching').length).toBeGreaterThan(0))
+    await waitFor(() => expect(screen.getAllByText('Intro to Sketching').length).toBeGreaterThan(0))
   })
 })

@@ -93,6 +93,8 @@ export default function RideDetails() {
             <WeekCalendar
               week={week.data}
               loading={week.loading}
+              error={week.error}
+              onRetry={week.reload}
               selected={selected}
               onSelectionChange={onSelectionChange}
               onWeekChange={(o) => {

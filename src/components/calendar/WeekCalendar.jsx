@@ -30,6 +30,8 @@ const DEFAULT_STATUS_TEXT = {
 export default function WeekCalendar({
   week,
   loading = false,
+  error = null,
+  onRetry,
   mode = 'single',
   selected = [],
   onSelectionChange,
@@ -52,7 +54,7 @@ export default function WeekCalendar({
   const bodyHeight = HEADER_PX + HOUR_PX * (last - first + 1)
   const hours = Array.from({ length: last - first }, (_, i) => first + i)
   const selectedDays = new Set(allSlots.filter((s) => selected.includes(s.id)).map((s) => s.date))
-  const noneOpen = week && !loading && !allSlots.some((s) => SELECTABLE.has(s.status))
+  const noneOpen = week && !loading && !error && !allSlots.some((s) => SELECTABLE.has(s.status))
 
   const toggle = (slot) => {
     if (!SELECTABLE.has(slot.status)) return
@@ -138,7 +140,8 @@ export default function WeekCalendar({
                     type="button"
                     className={`${styles.slot} ${styles[`slot_${look}`] ?? ''} ${slot.tone ? styles[`tone_${slot.tone}`] ?? '' : ''}`}
                     style={{ top, height }}
-                    disabled={!selectable}
+                    // Locked while a new week/type loads, so stale slots can't be picked.
+                    disabled={!selectable || loading}
                     aria-pressed={selectable ? isSelected : undefined}
                     aria-label={`${longDate(slot.date)}, ${formatHour(slot.start)} to ${formatHour(slot.end)}${slot.title ? `, ${slot.title}` : ''}: ${isSelected ? 'selected' : statusText[slot.status]?.toLowerCase()}${slot.price ? `, $${slot.price}` : ''}`}
                     onClick={() => toggle(slot)}
@@ -159,9 +162,19 @@ export default function WeekCalendar({
           )
         })}
 
-        {loading && (
+        {loading && !error && (
           <div className={styles.overlay} role="status">
             Loading times…
+          </div>
+        )}
+        {error && (
+          <div className={styles.overlay} role="alert">
+            <span>Couldn’t load times.</span>
+            {onRetry && (
+              <button type="button" className={styles.retry} onClick={onRetry}>
+                Try again
+              </button>
+            )}
           </div>
         )}
         {noneOpen && (

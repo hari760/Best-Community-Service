@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from '@testing-library/react'
+import { fireEvent, screen, within, waitFor } from '@testing-library/react'
 import { beforeEach } from 'vitest'
 import { renderApp } from '../../test/renderApp.jsx'
 import { resetDemo, setClock, setLatency } from '../../services/db.js'
@@ -19,7 +19,7 @@ describe('Rooms & Events (WP8)', () => {
     expect(firstName()).toBe('Study Room') // cheapest
 
     fireEvent.click(screen.getByRole('button', { name: 'Largest' }))
-    await vi.waitFor(() => expect(firstName()).toBe('Gym Hall'))
+    await waitFor(() => expect(firstName()).toBe('Gym Hall'))
 
     fireEvent.click(screen.getByRole('checkbox', { name: 'Kitchen access' }))
     fireEvent.click(screen.getByRole('button', { name: 'Up to $100' }))
@@ -29,7 +29,7 @@ describe('Rooms & Events (WP8)', () => {
     expect(await screen.findByText('No rooms match your search')).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'Clear all filters' }))
     expect(await screen.findByText('Total 18 rooms')).toBeInTheDocument()
-  }, 15000)
+  })
 
   it('books Main Hall end to end, signing in on the way (journey 1, REQ-3-3..3-6, P-05, P-08)', async () => {
     renderApp('/rooms/main-hall')
@@ -41,7 +41,7 @@ describe('Rooms & Events (WP8)', () => {
     expect(screen.getByText('Choose the type of event.')).toBeInTheDocument()
 
     // Pick an open evening slot ($250).
-    const evening = await vi.waitFor(() => {
+    const evening = await waitFor(() => {
       const slot = screen.getAllByRole('button').find((b) => /5 PM to 11 PM: available, \$250/.test(b.getAttribute('aria-label') ?? ''))
       expect(slot).toBeDefined()
       return slot

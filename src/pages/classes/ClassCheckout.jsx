@@ -7,6 +7,7 @@ import { useAsync } from '../../hooks/useAsync.js'
 import { getClassSession } from '../../services/slots.js'
 import { createBooking } from '../../services/bookings.js'
 import { formatRange, longDate } from '../../services/dates.js'
+import Loading from '../../components/Loading.jsx'
 
 /** Figma Class-Payments (35:3371). */
 export default function ClassCheckout() {
@@ -19,7 +20,7 @@ export default function ClassCheckout() {
 
   if (query.error) return <NotFound />
   const s = query.data
-  if (!s) return <p role="status">Loading…</p>
+  if (!s) return <Loading />
 
   const summary = [
     { label: 'Class', value: s.title },

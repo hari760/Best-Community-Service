@@ -8,6 +8,7 @@ import { useAsync } from '../../hooks/useAsync.js'
 import { listMyBookings } from '../../services/bookings.js'
 import { longDate, toISODate } from '../../services/dates.js'
 import styles from './Account.module.css'
+import Loading from '../../components/Loading.jsx'
 
 const FILTERS = [
   { id: 'all', label: 'All' },
@@ -60,7 +61,7 @@ export default function MyBookings() {
         </header>
 
         {error && <Alert>Couldn’t load your bookings. Please try again.</Alert>}
-        {loading && !data && <p role="status">Loading your bookings…</p>}
+        {loading && !data && <Loading label="Loading your bookings…" />}
 
         {data && items.length === 0 && (
           <div className={styles.empty} role="status">

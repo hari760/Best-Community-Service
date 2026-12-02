@@ -11,6 +11,7 @@ import { now } from '../../services/db.js'
 import roomIcon from '../../assets/icons/room.svg'
 import chevronDown from '../../assets/icons/chevron-down.svg'
 import styles from './Rooms.module.css'
+import Loading from '../../components/Loading.jsx'
 
 const EVENT_OPTIONS = [
   { value: '', label: 'Any event' },
@@ -135,7 +136,7 @@ export default function RoomResults() {
           </div>
 
           {error && <Alert>Couldn’t load rooms. Please try again.</Alert>}
-          {loading && !data && <p className={styles.loading} role="status">Loading rooms…</p>}
+          {loading && !data && <Loading label="Loading rooms…" />}
 
           {data && data.rooms.length === 0 && (
             <div className={styles.empty} role="status">

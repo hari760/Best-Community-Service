@@ -45,6 +45,8 @@ export default function VolunteerSlots({ title, subtitle, service, careType, leg
       <WeekCalendar
         week={week.data}
         loading={week.loading}
+        error={week.error}
+        onRetry={week.reload}
         mode="multi"
         selected={selected}
         onSelectionChange={(ids) => {
