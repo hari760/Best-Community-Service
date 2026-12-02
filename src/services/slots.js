@@ -240,6 +240,9 @@ export function holdSlot(id, userId) {
   return respond(() =>
     update((state) => {
       assertBookable(state, id, userId)
+      // Re-opening the same checkout keeps the original timer (no free extensions).
+      const existing = activeHold(state, holdKey(id, userId))
+      if (existing && existing.userId === userId) return { expiresAt: existing.expiresAt }
       // A user holds one slot at a time; starting a new checkout frees the old one.
       for (const [key, hold] of Object.entries(state.holds)) {
         if (hold.userId === userId) delete state.holds[key]

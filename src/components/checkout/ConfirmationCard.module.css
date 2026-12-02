@@ -1,0 +1,83 @@
+/* Figma Card/Confirmation (2018:150) */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 640px;
+  margin: 48px auto 0;
+  padding: 48px 48px 40px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-panel);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.message {
+  font-size: 14px;
+}
+
+.reference {
+  display: flex;
+  gap: 6px;
+  padding: 6px 14px;
+  background: #e8f1fd;
+  border-radius: 16px;
+  font-size: 13px;
+}
+
+.reference strong {
+  color: var(--color-link);
+}
+
+.details {
+  width: 100%;
+  margin: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 20px;
+  font-size: 14px;
+}
+
+.row + .row {
+  border-top: 1px solid var(--color-border);
+}
+
+.row dt {
+  color: var(--color-body);
+}
+
+.row dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+  color: var(--color-navy);
+}
+
+.row dd.emphasis {
+  font-size: 16px;
+}
+
+.home {
+  font-size: 14px;
+}
