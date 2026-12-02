@@ -1,0 +1,212 @@
+/* Figma: Card/Teach-Form and Input/* (Teach-Form 2035:102) */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 16px auto 0;
+  padding: 40px 48px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--color-body);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.sectionTitle {
+  padding: 0;
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row > * {
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-body);
+}
+
+.control {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--color-field);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--color-navy);
+}
+
+textarea.control {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.control::placeholder {
+  color: var(--color-placeholder);
+}
+
+.control:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 0;
+  border-color: var(--color-link);
+}
+
+.invalid {
+  border-color: var(--color-error);
+  background: #fff6f7;
+}
+
+.selectWrap {
+  position: relative;
+}
+
+.selectWrap select {
+  appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.chevron {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--color-body);
+}
+
+.error {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-error);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.alertError,
+.alertInfo {
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.alertError {
+  background: #fdecee;
+  color: var(--color-error);
+  border: 1px solid #f5c2c8;
+}
+
+.alertInfo {
+  background: #e8f1fd;
+  color: var(--color-navy);
+  border: 1px solid #c4dbf7;
+}
+
+/* Stepper (catering guests) */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #eef1f5;
+  border-radius: 8px;
+}
+
+.stepperLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.stepperControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepperMinus,
+.stepperPlus {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 0;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.stepperMinus {
+  background: #fff;
+  color: var(--color-navy);
+}
+
+.stepperPlus {
+  background: var(--color-link);
+  color: #fff;
+}
+
+.stepperMinus:disabled,
+.stepperPlus:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stepperValue {
+  min-width: 28px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-link);
+}

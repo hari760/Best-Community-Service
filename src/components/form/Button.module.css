@@ -1,0 +1,67 @@
+/* Figma: Button/Next, Button/Apply to teach, Button/Browse classes, Button/Back-to-home */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.md {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+
+/* Figma "Continue" on calendar pages: 160 x 52 */
+.lg {
+  min-width: 160px;
+  padding: 16px 32px;
+  border-radius: 26px;
+  font-size: 15px;
+}
+
+.primary {
+  background: var(--color-red);
+  color: #fff;
+}
+
+.blue {
+  background: var(--color-link);
+  color: #fff;
+}
+
+.green {
+  background: var(--color-green);
+  color: #fff;
+}
+
+.purple {
+  background: #7b4bc4;
+  color: #fff;
+}
+
+.outline {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-navy);
+  font-size: 13px;
+}
+
+.button:not(:disabled):hover {
+  filter: brightness(0.92);
+}
+
+.outline:not(:disabled):hover {
+  filter: none;
+  border-color: var(--color-navy);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

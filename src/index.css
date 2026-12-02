@@ -15,7 +15,10 @@
   --color-icon: #1e1e1e;          /* icon stroke (Figma variable) */
   --color-link: #0a6ada;          /* links, active nav, blue buttons */
   --color-green: #228b54;         /* volunteer buttons */
-  --color-red: #e0112b;           /* primary "Continue" buttons (≈ from screenshots) */
+  --color-red: #df142d;           /* primary buttons: Continue, Next, Submit (Figma) */
+  --color-error: #c4122a;         /* inline validation text (darker red for contrast) */
+  --color-placeholder: #969eb2;
+  --color-field: #f7f8fa;
   --color-border: #e1e5ec;
   --color-nav-border: #565656;
   --color-surface: #ffffff;
