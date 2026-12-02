@@ -26,13 +26,11 @@ import CareDetails from './pages/homecare/CareDetails.jsx'
 import CareCheckout from './pages/homecare/CareCheckout.jsx'
 import CareProvideSlots from './pages/homecare/CareProvideSlots.jsx'
 import CareQualifications from './pages/homecare/CareQualifications.jsx'
-import { ComingSoon, NotFound } from './pages/StatusPage.jsx'
-
-// Routes not built yet render a labelled placeholder; each one is replaced by its work package.
-const PLANNED = [
-  { path: '/donate', name: 'Donations', wp: 'WP15' },
-  { path: '/profile', name: 'Profile', wp: 'WP16' },
-]
+import DonationsHome, { AnonymousThankYou } from './pages/donations/DonationsHome.jsx'
+import DonatePage from './pages/donations/DonatePage.jsx'
+import MyBookings from './pages/account/MyBookings.jsx'
+import Profile from './pages/account/Profile.jsx'
+import { NotFound } from './pages/StatusPage.jsx'
 
 const authed = (element) => <RequireAuth>{element}</RequireAuth>
 
@@ -71,10 +69,13 @@ export default function App() {
         <Route path="home-care/provide" element={authed(<CareProvideSlots />)} />
         <Route path="home-care/provide/qualifications" element={authed(<CareQualifications />)} />
 
-        <Route path="my-bookings" element={authed(<ComingSoon name="My Bookings" wp="WP16" />)} />
-        {PLANNED.map((r) => (
-          <Route key={r.path} path={`${r.path}/*`} element={<ComingSoon name={r.name} wp={r.wp} />} />
-        ))}
+        <Route path="donate" element={<DonationsHome />} />
+        <Route path="donate/anonymous" element={<DonatePage anonymous />} />
+        <Route path="donate/registered" element={authed(<DonatePage anonymous={false} />)} />
+        <Route path="donate/thank-you" element={<AnonymousThankYou />} />
+
+        <Route path="my-bookings" element={authed(<MyBookings />)} />
+        <Route path="profile" element={authed(<Profile />)} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

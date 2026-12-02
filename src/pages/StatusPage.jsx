@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import BackButton from '../components/BackButton.jsx'
 import styles from './StatusPage.module.css'
 
-/** Simple centred card used for "not found" and for routes still being built. */
+/** Simple centred card used for "not found" and recovery messages. */
 export default function StatusPage({ title, message, showBack = true }) {
   return (
     <>
@@ -23,15 +23,6 @@ export function NotFound() {
     <StatusPage
       title="Page not found"
       message="We couldn't find that page. It may have moved, or the link may be wrong."
-    />
-  )
-}
-
-export function ComingSoon({ name, wp }) {
-  return (
-    <StatusPage
-      title={name}
-      message={`This screen is still being built (${wp}). Check back after the next update.`}
     />
   )
 }

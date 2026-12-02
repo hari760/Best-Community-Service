@@ -1,0 +1,74 @@
+/* Figma "Your donation" sidebar card (Donate-Anonymous 2054:367) */
+.amountCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 16px 20px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: var(--shadow-card);
+}
+
+.amountTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.amounts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.amount,
+.amountActive {
+  padding: 10px 0;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-navy);
+  cursor: pointer;
+}
+
+.amountActive {
+  background: #e8f1fd;
+  border: 1.5px solid var(--color-link);
+  color: var(--color-link);
+}
+
+.other {
+  grid-column: 1 / -1;
+}
+
+.otherField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.otherField input {
+  padding: 10px 12px;
+  background: var(--color-field);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--color-navy);
+}
+
+.note,
+.noteGreen {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--color-navy);
+}
+
+.noteGreen {
+  color: var(--color-green);
+  font-weight: 600;
+}

@@ -4,6 +4,7 @@ import { NotFound } from './StatusPage.jsx'
 import { useAuth } from '../auth/useAuth.js'
 import { useAsync } from '../hooks/useAsync.js'
 import { getBooking } from '../services/bookings.js'
+import { longDate, toISODate } from '../services/dates.js'
 
 const TITLES = {
   room: 'Booking confirmed',
@@ -28,9 +29,18 @@ export default function BookingConfirmation() {
   if (!booking) return <p role="status">Loading…</p>
 
   const isApplication = booking.kind === 'application'
+  const isDonation = booking.type === 'donation'
   const title = isApplication ? 'Application submitted' : TITLES[booking.type]
-  const rows = [...(booking.summary ?? [])]
-  if (booking.total != null && !isApplication) rows.push({ label: booking.type === 'class' ? 'Fee paid' : 'Total paid', value: `$${booking.total}`, emphasis: true })
+  let rows = [...(booking.summary ?? [])]
+  if (isDonation) {
+    rows = [
+      { label: 'Donor', value: `${user.name} · Registered donor` },
+      { label: 'Amount', value: `$${booking.amount}`, emphasis: true },
+      { label: 'Date', value: longDate(toISODate(new Date(booking.createdAt))) },
+    ]
+  } else if (booking.total != null && !isApplication) {
+    rows.push({ label: booking.type === 'class' ? 'Fee paid' : 'Total paid', value: `$${booking.total}`, emphasis: true })
+  }
   if (isApplication) rows.push({ label: 'Status', value: booking.status })
 
   return (
@@ -39,7 +49,9 @@ export default function BookingConfirmation() {
       message={
         isApplication
           ? 'You’re approved and your times are now open for booking. (Checks are simulated in this demo.)'
-          : 'Thank you! A confirmation has been sent to your email (simulated).'
+          : isDonation
+            ? 'Your gift supports classes, rides and home care in our community. A tax receipt was emailed to you (simulated).'
+            : 'Thank you! A confirmation has been sent to your email (simulated).'
       }
       refLabel={isApplication ? 'Application ref:' : booking.type === 'donation' ? 'Donation ref:' : 'Booking ref:'}
       reference={booking.ref}

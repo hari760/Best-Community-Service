@@ -50,6 +50,7 @@ export default function Checkout({
   onSuccess,
   restartPath,
   restartLabel = 'Choose another time',
+  validate, // optional () => error message, checked before paying (e.g. donation amount)
 }) {
   const user = useAuth()
   const [expiresAt, setExpiresAt] = useState(null)
@@ -91,6 +92,11 @@ export default function Checkout({
   const handlePay = async (e) => {
     e.preventDefault()
     setPayError('')
+    const problem = validate?.()
+    if (problem) {
+      setPayError(problem)
+      return
+    }
     let found = {}
     if (method === 'card' || method === 'emi') found = validateCard(card)
     if (method === 'gift' && giftCode.trim().length < 8) found = { gift: 'Enter the 8+ character code on your gift card.' }
@@ -220,7 +226,7 @@ export default function Checkout({
 
             <div className={styles.payRow}>
               <p className={styles.amount}>
-                {amount}
+                {amount > 0 ? amount : '—'}
                 <span>USD</span>
               </p>
               <Button type="submit" variant="blue" disabled={!accepted} loading={paying}>

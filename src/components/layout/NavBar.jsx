@@ -2,7 +2,7 @@ import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../../auth/useAuth.js'
 import { signOut } from '../../services/auth.js'
 import globeIcon from '../../assets/icons/globe.svg'
-import bellIcon from '../../assets/icons/bell.svg'
+import NotificationBell from './NotificationBell.jsx'
 import moonIcon from '../../assets/icons/moon.svg'
 import { SERVICE_LINKS } from '../../data/navigation.js'
 import styles from './NavBar.module.css'
@@ -55,15 +55,12 @@ export default function NavBar() {
         <NavLink to="/my-bookings" className={styles.utilityItem}>
           My Bookings
         </NavLink>
-        {/* Notifications dropdown arrives in WP16 (mock alerts). */}
-        <button type="button" className={styles.iconButton} aria-label="Notifications">
-          <img src={bellIcon} alt="" width="24" height="25" />
-        </button>
+        <NotificationBell />
         {user ? (
           <>
-            <span className={styles.userName} title={user.email}>
+            <Link to="/profile" className={styles.userName} title={`Profile (${user.email})`}>
               Hi, {user.name.split(' ')[0]}
-            </span>
+            </Link>
             <button type="button" className={styles.utilityItem} onClick={handleSignOut}>
               Sign out
             </button>
