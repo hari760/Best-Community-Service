@@ -3,7 +3,6 @@ import chevronRight from '../../assets/icons/chevron-right-dark.svg'
 import { compactRange, formatHour, longDate } from '../../services/dates.js'
 import styles from './WeekCalendar.module.css'
 
-const HOUR_PX = 30 // Figma Week-View: 30px per hour
 const HEADER_PX = 52
 
 /** Statuses a user can click. Everything else is shown but locked. */
@@ -44,6 +43,7 @@ export default function WeekCalendar({
   describe,
   startHour,
   endHour,
+  hourPx: HOUR_PX = 30, // Figma Week-View: 30px per hour (classes calendar uses 40)
   emptyMessage = 'No open times this week. Try the next week.',
 }) {
   const allSlots = week ? week.days.flatMap((d) => d.slots) : []

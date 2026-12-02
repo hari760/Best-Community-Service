@@ -1,0 +1,41 @@
+/* Figma Card/Care-Slots-style card, 1000px wide (Teach-Availability, Drive-Availability) */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 1000px;
+  margin: 16px auto 0;
+  padding: 36px 40px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.subtitle {
+  font-size: 14px;
+}
+
+.count {
+  margin-top: -8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -12px;
+}

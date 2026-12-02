@@ -174,7 +174,7 @@ function decorateSession(state, s, userId) {
   if (isPast(s.date, s.start)) status = 'past'
   else if (s.full || enrolledCount(state, id) >= s.capacity) status = 'full'
   else if (registered) status = 'registered'
-  return { ...s, id, price: PRICES.classSession, status }
+  return { ...s, id, tone: s.category, price: PRICES.classSession, status }
 }
 
 export function getClassWeek({ offset = 0, userId = null } = {}) {

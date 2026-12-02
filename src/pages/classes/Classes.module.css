@@ -1,0 +1,209 @@
+/* Figma Classes-Calendar (35:1952) and Class-Details (35:2829) */
+.calendarCard {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 863px;
+  margin: 16px auto 0;
+  padding: 32px 32px 28px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.cardTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.continueRow {
+  display: flex;
+  justify-content: flex-end;
+  width: 863px;
+  margin: 28px auto 0;
+}
+
+/* Class-Details */
+.detailBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding: 14px 20px;
+  background: #f9fafc;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(13, 26, 64, 0.04);
+}
+
+.detailBarTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.detailTabs {
+  display: flex;
+  gap: 12px;
+  margin-right: 140px;
+}
+
+.detailTab,
+.detailTabActive {
+  padding: 5px 14px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-body);
+}
+
+.detailTabActive {
+  background: var(--color-navy);
+  color: #fff;
+  font-weight: 700;
+}
+
+.classTitle {
+  margin: 32px 0 24px 12px;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.classCard {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-left: 12px;
+  padding: 24px 24px 40px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: var(--shadow-panel);
+}
+
+.classLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.location {
+  font-size: 13px;
+  color: var(--color-navy);
+}
+
+.categoryTag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: #f0f2f6;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.included ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.classRight {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 470px;
+}
+
+.rating {
+  font-size: 12px;
+  color: var(--color-navy);
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.price span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--color-body);
+}
+
+.register {
+  border-radius: 4px;
+  min-width: 117px;
+  font-size: 12px;
+}
+
+.blocked {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-error);
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 14px 16px;
+  background: #f0f2f6;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.smallHeading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.about {
+  margin-top: -6px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.instructor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #e8f1fd;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.initials {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-link);
+  font-size: 13px;
+  color: #fff;
+}

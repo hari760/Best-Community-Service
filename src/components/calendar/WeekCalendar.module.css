@@ -229,6 +229,52 @@
   color: var(--color-link);
 }
 
+/* Class categories (Figma Classes-Calendar 2030:215, 2030:294) */
+.slot_available.tone_spanish {
+  background: #e8f1fd;
+  border-color: rgba(10, 106, 218, 0.5);
+  color: #0854b0;
+}
+
+.slot_available.tone_arts {
+  background: #fff1e2;
+  border-color: rgba(230, 126, 34, 0.5);
+  color: #b0580a;
+}
+
+.slot_available.tone_painting {
+  background: #f3edfb;
+  border-color: rgba(130, 80, 200, 0.5);
+  color: #6a3cae;
+}
+
+.slot_selected.tone_spanish {
+  background: var(--color-link);
+}
+
+.slot_selected.tone_arts {
+  background: #d9691a;
+}
+
+.slot_selected.tone_painting {
+  background: #8250c8;
+}
+
+.swatch_spanish {
+  background: #e8f1fd;
+  border: 1px solid var(--color-link);
+}
+
+.swatch_arts {
+  background: #fff1e2;
+  border: 1px solid #e67e22;
+}
+
+.swatch_painting {
+  background: #f3edfb;
+  border: 1px solid #8250c8;
+}
+
 /* Overlays: loading and empty states */
 .overlay {
   position: absolute;

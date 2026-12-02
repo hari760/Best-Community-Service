@@ -1,0 +1,49 @@
+/* Figma Classes-Home 2029:136: 1078px wide, title 36px, two cards with 24px gap */
+.chooser {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-top: 28px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.options {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+}
+
+.option {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 32px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.optionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.optionText {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.cta {
+  margin-top: auto;
+}

@@ -65,6 +65,11 @@ export function compactRange(start, end) {
   return start < 12 === end < 12 ? `${s.replace(/ (AM|PM)$/, '')}–${e}` : `${s}–${e}`
 }
 
+/** "Thu, 12 Nov 2026 · 6–8 PM" (Figma volunteer confirmations) */
+export function slotLabel(date, start, end) {
+  return `${shortDate(date)} ${fromISODate(date).getFullYear()} · ${compactRange(start, end)}`
+}
+
 /** "6 PM – 8 PM" */
 export function formatRange(start, end) {
   return `${formatHour(start)} – ${formatHour(end)}`
