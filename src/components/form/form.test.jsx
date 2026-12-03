@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { fireEvent, render, screen } from '@testing-library/react'
+import { act, fireEvent, render, screen } from '@testing-library/react'
 import Field from './Field.jsx'
 import Stepper from './Stepper.jsx'
 import Button from './Button.jsx'
@@ -74,6 +74,19 @@ describe('form kit (WP5, REQ-2-8)', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Decrease number of guests to cater' }))
     fireEvent.click(screen.getByRole('button', { name: 'Decrease number of guests to cater' }))
     expect(screen.getByText('0')).toBeInTheDocument()
+  })
+
+  it('stepper counts every click even when clicks arrive in one batch (QA regression)', () => {
+    function Wrapper() {
+      const [v, setV] = useState(0)
+      return <Stepper label="Number of guests to cater" value={v} onChange={setV} min={0} max={200} step={5} />
+    }
+    render(<Wrapper />)
+    const plus = screen.getByRole('button', { name: 'Increase number of guests to cater' })
+    act(() => {
+      for (let i = 0; i < 16; i += 1) plus.click()
+    })
+    expect(screen.getByText('80')).toBeInTheDocument()
   })
 
   it('loading buttons are disabled and announce busy', () => {

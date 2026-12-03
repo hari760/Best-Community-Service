@@ -1,8 +1,12 @@
 import styles from './Form.module.css'
 
-/** Figma "Number of guests to cater" − 80 + control. */
+/**
+ * Figma "Number of guests to cater" − 80 + control.
+ * `onChange` must be a React state setter: it receives an updater function, so rapid
+ * repeated clicks always add to the latest value instead of a stale one.
+ */
 export default function Stepper({ label, value, onChange, min = 0, max = 999, step = 1 }) {
-  const set = (v) => onChange(Math.min(max, Math.max(min, v)))
+  const nudge = (delta) => onChange((current) => Math.min(max, Math.max(min, current + delta)))
   return (
     <div className={styles.stepper} role="group" aria-label={label}>
       <span className={styles.stepperLabel}>{label}</span>
@@ -10,7 +14,7 @@ export default function Stepper({ label, value, onChange, min = 0, max = 999, st
         <button
           type="button"
           className={styles.stepperMinus}
-          onClick={() => set(value - step)}
+          onClick={() => nudge(-step)}
           disabled={value <= min}
           aria-label={`Decrease ${label.toLowerCase()}`}
         >
@@ -22,7 +26,7 @@ export default function Stepper({ label, value, onChange, min = 0, max = 999, st
         <button
           type="button"
           className={styles.stepperPlus}
-          onClick={() => set(value + step)}
+          onClick={() => nudge(step)}
           disabled={value >= max}
           aria-label={`Increase ${label.toLowerCase()}`}
         >
