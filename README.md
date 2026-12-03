@@ -54,7 +54,7 @@ npm run check      # lint + tests + build in one go
 
 **Trying the app:**
 - **Demo account:** `demo@bcs.test` / `demo1234`, or create your own account (simulated).
-- **Card payments:** any card number with 12–19 digits works. Numbers ending in `0000` are declined, so you can see the error screen.
+- **Card payments:** any card number with 12–19 digits works.
 - **Start over:** **Reset demo data** in the footer clears all bookings and signs you out.
 - **Volunteer flow:** run it in one browser. Cover a slot as a volunteer, then book it.
 

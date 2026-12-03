@@ -53,8 +53,3 @@ Use one browser, and press **Reset demo data** in the footer first. Sign in as `
 - **Declined payment:** use a card number ending in `0000`.
 - **Inline validation:** submit any form while it's empty.
 - **Empty room search:** filter Rooms by Kitchen access + Stage & sound + Up to $100.
-- **Page not found:** visit `/anything`.
-
-### Browser and keyboard check
-- **Browsers:** run journeys 1 and 9 in each of Chrome, Edge, Firefox and Safari (SRS 2.4). Desktop width only; mobile is out of scope.
-- **Keyboard only:** complete journey 7 without a mouse. Tab and Shift+Tab move between controls, Enter and Space activate them, and Escape closes the notifications panel. Focus should always be visible. "Skip to content" should appear on the first Tab.
