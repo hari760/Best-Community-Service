@@ -50,6 +50,5 @@ Use one browser, and press **Reset demo data** in the footer first. Sign in as `
 | 10 | Donate as a registered donor | Donations → Donate with profile → sign in → $50 → Donate | Donor: your name · Registered donor; appears in My Bookings |
 
 **Error states worth showing in a demo:**
-- **Declined payment:** use a card number ending in `0000`.
 - **Inline validation:** submit any form while it's empty.
 - **Empty room search:** filter Rooms by Kitchen access + Stage & sound + Up to $100.

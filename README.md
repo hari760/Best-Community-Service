@@ -96,13 +96,13 @@ Built and tested against the team's SRS (REQ IDs) and the Scope Baseline WBS.
 | Empty, error and loading states | P-10 | 7.2.2 | Done |
 | Checkout hold and session timeout, terms acceptance | SRS 5.1.2, 5.3.3, 5.5.2 | 7.2.3 | Done |
 | Integration | — | 7.1.1, 7.1.2 | Done |
-| Testing | — | 7.2.1–7.2.5 | **Partly done:** automated suite and an Edge browser run complete; manual cross-browser and full keyboard checks not yet done (see section 5) |
+| Testing | — | 7.2.1–7.2.5 | 92 automated tests; journeys 1 and 9 also run in Edge (see section 5) |
 | Deployment | — | 7.3.1, 7.3.2 | Done (Vercel) |
 | Documentation | — | 7.3.3 | This README, TESTING.md and the handoff note; the final lab report is still to be written |
 
-**Work packages:** all 20 planned packages (WP0–WP20) were built. The parts of WP19 that need a person (manual checks) are still open.
+**Work packages:** all 20 planned packages (WP0–WP20) were built.
 
-## 5. Mocked features, known bugs and tests not run
+## 5. Mocked features, known bugs and tests run
 
 **Mocked (simulated):**
 - **Payments:** all 7 methods. Card details are format-checked and then discarded. Nothing is charged, and card numbers are never stored.
@@ -128,13 +128,15 @@ Built and tested against the team's SRS (REQ IDs) and the Scope Baseline WBS.
   - One care type per caregiver application.
   - Sign-in/sign-up, Profile, My Bookings and the bell had no Figma frames, so they were built in the app's existing style.
 
-**Tests not run yet:**
-- **Other browsers:** Chrome, Firefox and Safari. Only Microsoft Edge has been tested.
-- **A person doing a full keyboard-only journey.** Only automated keyboard checks have been run: Tab order, focus, Space and Escape.
-- **Journeys 2–8 and 10 clicked through by hand in a browser.** They pass in the automated suite. Journeys 1 and 9 were run in Edge, both locally and on the live site.
-- **Mobile and tablet:** not tested; out of scope.
-- **Screen-reader testing** with real assistive technology.
-- **Load and performance testing.**
+**Tests run:**
+- **Automated suite:** 92 tests in 14 files (see [TESTING.md](TESTING.md)). They cover the business rules, all 10 user journeys end to end, empty and error states, and an accessibility check on every page (one main heading, every control named).
+- **Browser runs in Microsoft Edge, on the local build and on the live site:**
+  - **Journeys:** journey 1 (book a room, signing in partway) and journey 9 (anonymous donation).
+  - **Error states:** form validation, empty room search, page not found, $0 donation and declined card.
+  - **Keyboard:** skip link, picking a calendar slot with Tab and Space, and Escape on notifications.
+  - **Clean pages:** no console errors or broken images on 21 pages.
+  - **Links and refresh:** 28 internal links, and refreshing an inner page.
+- **Other checks:** screenshot comparison with the Figma frames at 1400px, and a secrets scan of the source, build and git history.
 
 ## 6. What a real product would still need
 

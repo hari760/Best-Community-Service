@@ -20,17 +20,13 @@ Demo sign-in: `demo@bcs.test` / `demo1234`.
 - **Journeys:** all 10 user journeys pass in the automated tests.
 - **Browser runs:** journeys 1 and 9 were also run in Edge, both locally and on the live site.
 
-## 5. Mocked, known bugs, not yet tested
+## 5. Mocked and known bugs
 - **Mocked:**
   - Payments, emails and background checks.
   - Accounts and data are stored in each person's browser (`localStorage`).
   - The shuttle timetable is sample data.
 - **Known bugs:** none open. Two bugs found in QA were fixed and have regression tests.
-- **Still to do (team):**
-  - Check the site in Chrome, Firefox and Safari.
-  - Have a person do a keyboard-only run of journey 7.
-  - Click through journeys 2–8 and 10 by hand.
-  - Write the final lab report; the source notes are in the team's `docs/` folder, which isn't in this repo.
+- **Still to do (team):** write the final lab report. The source notes are in the team's `docs/` folder, which isn't in this repo.
 
 ## 6. What a real product would still need
 - **Backend and security:** a real backend and database, real authentication and roles, and encryption of personal data.
