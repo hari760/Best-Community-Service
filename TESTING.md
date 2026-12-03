@@ -11,7 +11,7 @@ npm run check     # lint + all tests + production build
 npm test          # tests only
 ```
 
-**Last result:** 14 test files and 91 tests, all passing, with lint clean and the build OK. The suite was run three times in a row to confirm it's stable.
+**Last result:** 14 test files and 92 tests, all passing, with lint clean and the build OK. The suite was run three times in a row to confirm it's stable.
 
 The tests use a fixed date, Sunday 8 Nov 2026 (the same week as the Figma frames), and the mock services with no artificial delay. Each test starts from fresh demo data.
 
