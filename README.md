@@ -10,6 +10,16 @@ This is a web app for a local non-profit community centre, built as a course pro
 - **Start over:** "Reset demo data" in the footer clears all bookings and signs you out.
 - **Volunteer flow:** run it in the same browser. Cover a slot as a volunteer, then book it as a user.
 
+## What you can do
+- **Rooms & Events:** search rooms, then book a time slot with equipment and catering.
+- **Classes:** register for a class ($10), or volunteer to teach a new one.
+- **Transportation:** view the shuttle map and timetable, book a ride ($5 per leg), or volunteer to drive.
+- **Home Care:** book an elderly or disability care visit ($15), or volunteer as a caregiver.
+- **Donations:** give anonymously, or as a signed-in donor.
+- **Your account:** My Bookings, Profile, and notifications in the bell.
+
+Volunteers cover time slots, and people can book only covered slots.
+
 ## Run locally
 Requires Node 20 or newer.
 
@@ -18,6 +28,8 @@ npm install
 npm run dev        # http://localhost:5173
 npm run check      # lint + tests + production build
 ```
+
+See [TESTING.md](TESTING.md) for what the 91 automated tests cover and the manual walkthrough of all 10 user journeys.
 
 ## How it's built
 - **Stack:** Vite, React and React Router, with plain CSS Modules. The design colours and sizes come from Figma (see `src/index.css`).
