@@ -31,7 +31,6 @@ Demo sign-in: `demo@bcs.test` / `demo1234`.
 ## 6. What a real product would still need
 - **Backend and security:** a real backend and database, real authentication and roles, and encryption of personal data.
 - **Outside services:** a payment provider, email sending and genuine volunteer vetting.
-- **Admin dashboard.**
 - **Layouts and accessibility:** mobile layouts and a full accessibility audit.
 - **Display options:** dark mode and multiple languages.
 - **Operations:** monitoring, and load and performance testing against the SRS targets.

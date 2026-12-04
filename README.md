@@ -19,7 +19,7 @@ A web app for "Best Community Service", a local non-profit community centre, bui
 - **Accounts:** sign up, sign in, profile, My Bookings, and a notifications bell that stands in for emails.
 
 **How slots work:**
-1. An admin creates time slots. These are hardcoded for now.
+1. Time slots are set up in advance (built into the app).
 2. Volunteers cover slots.
 3. People can book only covered slots.
 
@@ -27,7 +27,6 @@ During checkout the chosen slot is held for 30 minutes.
 
 **Out of scope (by decision):**
 - **Layouts:** mobile and tablet. The prototype is desktop only.
-- **Admin dashboard.**
 - **Display options:** dark mode and other languages. The controls are shown but don't work.
 - **Pages without designs:** footer pages (About, Careers and so on), and the Reviews and Schedule tabs on a class.
 - **Production targets:** performance, uptime and load targets.
@@ -150,7 +149,6 @@ Built and tested against the team's SRS (REQ IDs) and the Scope Baseline WBS.
   - A real payment provider (for example Stripe or PayPal), with receipts and refunds.
   - Real email sending for confirmations, tax receipts and volunteer alerts.
   - Genuine licence and background checks, with a review step before volunteers are approved.
-- **Admin tools:** an admin dashboard to create slots, rooms, classes and prices, and to manage bookings and volunteers.
 - **Layout and accessibility:**
   - Responsive layouts for phones and tablets.
   - A full accessibility audit (WCAG), including screen-reader testing.

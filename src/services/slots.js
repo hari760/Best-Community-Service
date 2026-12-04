@@ -1,6 +1,6 @@
 // Time slots for every calendar in the app.
 //
-// Flow (scope decision): an admin creates slots (hardcoded here as SCHEDULES), volunteers
+// Flow (scope decision): slots are set up in advance (hardcoded here as SCHEDULES), volunteers
 // cover them, and users can book only covered slots. Rooms are booked directly.
 //
 // Slot ids:
