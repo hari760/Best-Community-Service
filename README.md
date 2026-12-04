@@ -25,12 +25,6 @@ A web app for "Best Community Service", a local non-profit community centre, bui
 
 During checkout the chosen slot is held for 30 minutes.
 
-**Out of scope (by decision):**
-- **Layouts:** mobile and tablet. The prototype is desktop only.
-- **Display options:** dark mode and other languages. The controls are shown but don't work.
-- **Pages without designs:** footer pages (About, Careers and so on), and the Reviews and Schedule tabs on a class.
-- **Production targets:** performance, uptime and load targets.
-
 ## 2. Setup, run, test and build
 
 Verified on 2 Dec 2026 with **Node 24.14** and **npm 11.9** on Windows.
